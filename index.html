@@ -1,0 +1,440 @@
+<title>巡り祭 第二弾 アーカイブ ｜ ブラックエンジン × お金の巡り</title>
+<meta name="description" content="「巡り祭 第二弾 ─ ブラックエンジン × お金の巡り」全ライブ配信アーカイブ。ナビゲーター渡邉有優美（あゆみかん）が各界のゲストと語った回を、ひとつのページにまとめました。">
+<style>
+  :root{
+    --ivory:#F6F1E9; --ivory-2:#EFE7DA; --ivory-3:#E7DCCB;
+    --ink:#2A2230; --ink-soft:#6c6272; --ink-faint:#9b91a3;
+    --resin:#B87B2A; --resin-glow:#E4AC5A; --resin-deep:#8a5716;
+    --amethyst:#7B5EA7; --amethyst-deep:#4B3A63; --amethyst-lt:#B49BD6;
+    --incense:#221A2B; --incense-2:#2E2338;
+    --hair:#DCCFBB; --card:#FFFFFF;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;
+    --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",YuGothic,"Noto Sans JP",sans-serif;
+    --latin:"Optima","Futura","Gill Sans",var(--serif);
+    --sh:0 30px 70px -34px rgba(42,34,48,.4);
+    --sh-sm:0 14px 34px -20px rgba(42,34,48,.34);
+    --maxw:1180px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--ivory:#171220;--ivory-2:#1E1729;--ivory-3:#261D33;--ink:#EFE7DB;--ink-soft:#b6abb9;--ink-faint:#8a7f92;
+      --hair:#33283f;--card:#1E1729;--sh:0 30px 70px -34px rgba(0,0,0,.75);--sh-sm:0 14px 34px -20px rgba(0,0,0,.6);}
+  }
+  :root[data-theme="light"]{--ivory:#F6F1E9;--ivory-2:#EFE7DA;--ivory-3:#E7DCCB;--ink:#2A2230;--ink-soft:#6c6272;--ink-faint:#9b91a3;
+    --hair:#DCCFBB;--card:#FFFFFF;--sh:0 30px 70px -34px rgba(42,34,48,.4);--sh-sm:0 14px 34px -20px rgba(42,34,48,.34);}
+  :root[data-theme="dark"]{--ivory:#171220;--ivory-2:#1E1729;--ivory-3:#261D33;--ink:#EFE7DB;--ink-soft:#b6abb9;--ink-faint:#8a7f92;
+    --hair:#33283f;--card:#1E1729;--sh:0 30px 70px -34px rgba(0,0,0,.75);--sh-sm:0 14px 34px -20px rgba(0,0,0,.6);}
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);line-height:1.9;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;
+    font-feature-settings:"palt" 1}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.4;text-wrap:balance;margin:0}
+  p{margin:0}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  [hidden]{display:none!important}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  .narrow{max-width:820px}
+  .eyebrow{font-family:var(--latin);font-size:.74rem;letter-spacing:.4em;text-transform:uppercase;font-weight:600;color:var(--resin);display:inline-block}
+  .sec{padding:110px 0}
+  @media(max-width:720px){.sec{padding:70px 0}}
+  .quiet{background:var(--ivory-2)}
+
+  /* smoke divider motif */
+  .smoke{display:block;margin:0 auto;width:34px;height:74px;opacity:.55}
+  .smoke path{fill:none;stroke:var(--resin);stroke-width:1.4;stroke-linecap:round;
+    stroke-dasharray:5 7;animation:drift 6s linear infinite}
+  @keyframes drift{to{stroke-dashoffset:-48}}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:.6em;border:none;cursor:pointer;font-family:var(--sans);font-weight:700;
+    font-size:.98rem;letter-spacing:.04em;padding:17px 40px;border-radius:2px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s}
+  .btn-gold{background:linear-gradient(180deg,var(--resin-glow),var(--resin));color:#2b1a05}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 40px -16px rgba(184,123,42,.7)}
+  .btn-line{background:transparent;border:1px solid currentColor;color:var(--ink);padding:16px 34px}
+  .btn-line:hover{background:var(--ink);color:var(--ivory)}
+
+  /* nav (shared with index.html) */
+  .anb{background:var(--ink);color:var(--ivory);text-align:center;font-size:.75rem;letter-spacing:.14em;padding:9px 16px}
+  .nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--ivory) 90%,transparent);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--hair);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:15px 26px}
+  .nav .menu{display:flex;gap:24px;font-size:.82rem;letter-spacing:.03em}
+  .nav .menu a{color:var(--ink-soft);transition:.2s}
+  .nav .menu a:hover{color:var(--resin)}
+  .nav .menu a.on{color:var(--resin)}
+  .nav .brand{display:flex;align-items:center;gap:9px;justify-self:center;font-family:var(--latin);letter-spacing:.24em;text-transform:uppercase;font-size:.9rem;color:var(--ink)}
+  .nav .icons{justify-self:end;display:flex;gap:16px;align-items:center}
+  .nav .icons a{color:var(--ink);opacity:.78;transition:.2s;display:grid;place-items:center}
+  .nav .icons a:hover{opacity:1;color:var(--resin)}
+  .nav .icons svg{width:20px;height:20px;display:block}
+  .nav .ham{display:none;background:none;border:none;font-size:1.3rem;color:var(--ink);cursor:pointer;justify-self:start}
+  .mark{width:26px;height:26px;flex:0 0 auto}
+  @media(max-width:820px){.nav{grid-template-columns:auto 1fr auto;padding:13px 18px}.nav .menu{display:none}.nav .ham{display:block}.nav .brand{font-size:.8rem;letter-spacing:.18em}}
+  .mobmenu{display:none}
+  @media(max-width:820px){
+    .mobmenu{position:fixed;top:0;left:0;right:0;z-index:59;background:var(--ivory);border-bottom:1px solid var(--hair);
+      transform:translateY(-110%);transition:transform .32s cubic-bezier(.2,.8,.2,1);padding:66px 22px 20px;display:grid;gap:2px;box-shadow:var(--sh)}
+    .mobmenu.open{transform:translateY(0)}
+    .mobmenu a{padding:14px 6px;border-bottom:1px solid var(--hair);font-size:1rem;color:var(--ink)}
+  }
+
+  /* page hero */
+  .phero{background:var(--incense);color:var(--ivory);position:relative;overflow:hidden;padding:96px 0 88px;text-align:center}
+  @media(max-width:720px){.phero{padding:64px 0 58px}}
+  .phero::before{content:"";position:absolute;inset:0;
+    background:radial-gradient(60% 70% at 50% 0%,rgba(228,172,90,.22),transparent 70%),
+               radial-gradient(50% 60% at 80% 100%,rgba(123,94,167,.28),transparent 72%)}
+  .phero .wrap{position:relative;z-index:2}
+  .phero .eyebrow{color:var(--resin-glow)}
+  .phero h1{font-size:clamp(2.1rem,4.6vw,3.5rem);letter-spacing:.06em;margin-top:18px;color:#fff}
+  .phero h1 em{font-style:normal;display:block;font-family:var(--latin);font-size:.3em;letter-spacing:.4em;
+    color:var(--resin-glow);margin-top:18px;font-weight:600}
+  .phero .lead{color:#c9bdd6;margin:26px auto 0;max-width:52ch;font-size:1rem;line-height:2}
+  .phero .meta{margin-top:30px;display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap;font-size:.82rem;color:#c9bdd6;letter-spacing:.04em}
+  .phero .meta span{display:inline-flex;align-items:center;gap:8px}
+  .phero .meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--resin-glow)}
+  .phero .meta b{color:#fff;font-weight:700}
+  .phero .acts{margin-top:34px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+  .phero .btn-line{color:#fff;border-color:rgba(255,255,255,.5)}
+  .phero .btn-line:hover{background:#fff;color:var(--incense)}
+
+  /* section heading */
+  .sh{max-width:720px;margin-inline:auto;text-align:center}
+  .sh .eyebrow{margin-bottom:16px}
+  .sh h2{font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:.02em}
+  .sh p{color:var(--ink-soft);margin-top:20px;font-size:1.02rem}
+
+  /* video grid */
+  .vtools{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;margin:52px 0 26px}
+  .vcount{font-size:.84rem;color:var(--ink-faint);letter-spacing:.08em;font-family:var(--latin)}
+  .vcount b{font-family:var(--serif);color:var(--resin);font-size:1.5rem;margin:0 .18em;letter-spacing:0}
+  .vsearch{position:relative;flex:0 1 300px}
+  .vsearch input{width:100%;background:var(--card);border:1px solid var(--hair);border-radius:2px;color:var(--ink);
+    font-family:var(--sans);font-size:.9rem;padding:12px 14px 12px 38px;outline:none;transition:border-color .2s}
+  .vsearch input:focus{border-color:var(--resin)}
+  .vsearch svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--ink-faint)}
+
+  .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  @media(max-width:980px){.vgrid{grid-template-columns:repeat(2,1fr);gap:24px}}
+  @media(max-width:620px){.vgrid{grid-template-columns:1fr}}
+
+  .vcard{background:var(--card);border:1px solid var(--hair);border-radius:3px;overflow:hidden;box-shadow:var(--sh-sm);
+    display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+  .vcard:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+  .vcard.playing{transform:none}
+
+  .vthumb{position:relative;display:block;width:100%;padding:0;border:none;background:var(--ivory-3);
+    aspect-ratio:16/9;overflow:hidden;cursor:pointer;font:inherit;color:inherit}
+  .vthumb img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+  .vcard:hover .vthumb img{transform:scale(1.05)}
+  .vthumb::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(34,26,43,.38),rgba(34,26,43,.04) 34%,rgba(34,26,43,.46));
+    opacity:.85;transition:opacity .3s}
+  .vcard:hover .vthumb::after{opacity:.6}
+  .vthumb .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;
+    width:62px;height:62px;border-radius:50%;display:grid;place-items:center;
+    background:linear-gradient(180deg,var(--resin-glow),var(--resin));box-shadow:0 14px 34px -12px rgba(0,0,0,.65);
+    transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+  .vcard:hover .vthumb .play{transform:translate(-50%,-50%) scale(1.09)}
+  .vthumb .play svg{width:20px;height:20px;margin-left:3px;fill:#2b1a05}
+  .vthumb .no{position:absolute;left:14px;top:12px;z-index:2;font-family:var(--serif);color:#fff;font-size:.86rem;
+    letter-spacing:.16em;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+  .vthumb .dur{position:absolute;right:12px;bottom:11px;z-index:2;background:rgba(20,14,26,.82);color:#fff;
+    font-size:.72rem;letter-spacing:.06em;padding:3px 8px;border-radius:2px;font-family:var(--latin)}
+  .vthumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  /* placeholder tile (video not set yet) */
+  .vthumb.soon{background:
+      radial-gradient(70% 90% at 50% 8%,rgba(228,172,90,.2),transparent 66%),
+      linear-gradient(180deg,var(--incense-2),var(--incense));cursor:default}
+  .vthumb.soon::after{display:none}
+  .vthumb.soon .ph{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:2px}
+  .vthumb.soon .ph em{font-style:normal;font-family:var(--latin);font-size:.62rem;letter-spacing:.34em;
+    text-transform:uppercase;color:var(--resin-glow)}
+  .vthumb.soon .ph b{font-family:var(--serif);font-weight:600;font-size:1rem;letter-spacing:.14em;color:#fff}
+  .vthumb.soon .smoke{width:26px;height:52px;margin-bottom:6px}
+
+  .vbody{padding:22px 24px 26px;display:flex;flex-direction:column;gap:9px;flex:1}
+  .vbody .vdate{font-family:var(--latin);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amethyst)}
+  .vbody h3{font-size:1.1rem;letter-spacing:.02em;line-height:1.6}
+  .vbody p{color:var(--ink-soft);font-size:.9rem;line-height:1.9}
+  .vbody .tags{margin-top:auto;padding-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+  .vbody .tag{border:1px solid var(--hair);color:var(--resin);border-radius:2px;padding:5px 11px;font-size:.72rem;font-weight:700;letter-spacing:.04em}
+
+  .vempty{grid-column:1/-1;text-align:center;color:var(--ink-soft);border:1px dashed var(--hair);border-radius:3px;
+    padding:52px 26px;background:var(--card);font-size:.95rem}
+
+  /* closing band */
+  .band{background:var(--incense);color:var(--ivory);text-align:center}
+  .band h2{color:#fff;font-size:clamp(1.6rem,3vw,2.3rem)}
+  .band p{color:#c9bdd6;margin:20px auto 0;max-width:40ch}
+  .band .acts{margin-top:34px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+  .band .btn-line{color:#fff;border-color:rgba(255,255,255,.5)}
+  .band .btn-line:hover{background:#fff;color:var(--incense)}
+
+  footer{background:var(--ivory-2);color:var(--ink-soft);text-align:center;padding:64px 26px 76px;border-top:1px solid var(--hair)}
+  footer .wm{display:inline-flex;align-items:center;gap:12px;font-family:var(--latin);letter-spacing:.28em;text-transform:uppercase;color:var(--ink);font-size:1rem}
+  footer .tag{margin-top:14px;font-family:var(--serif);color:var(--ink-soft);letter-spacing:.06em}
+  .foot-links{display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:center;margin-top:24px;font-size:.8rem}
+  .foot-links a{color:var(--ink-soft);transition:.2s}
+  .foot-links a:hover{color:var(--resin)}
+  .fine{max-width:660px;margin:26px auto 0;font-size:.72rem;opacity:.72;line-height:1.8}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .rv.d1{transition-delay:.09s}.rv.d2{transition-delay:.18s}.rv.d3{transition-delay:.27s}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.smoke path{animation:none}}
+</style>
+
+<div class="anb">SNSで３０００万回以上再生されているブランド</div>
+<header class="nav">
+  <nav class="menu">
+    <a href="https://aonjasmine.com/">Home</a>
+    <a href="https://aonjasmine.com/collections/all">全ての商品</a>
+    <a href="https://aonjasmine.com/products/frankincense-yemen">乳香</a>
+    <a href="./" class="on">巡り祭</a>
+  </nav>
+  <button class="ham" id="ham" aria-label="メニュー" aria-expanded="false">☰</button>
+  <a href="https://aonjasmine.com/" class="brand">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#7B5EA7" stroke-width="1"/><g fill="#7B5EA7"><circle cx="20" cy="20" r="3.4"/><path d="M20 6 C23 13 23 15 20 20 C17 15 17 13 20 6Z" opacity=".85"/><path d="M20 34 C23 27 23 25 20 20 C17 25 17 27 20 34Z" opacity=".85"/><path d="M6 20 C13 23 15 23 20 20 C15 17 13 17 6 20Z" opacity=".85"/><path d="M34 20 C27 23 25 23 20 20 C25 17 27 17 34 20Z" opacity=".85"/></g></svg>
+    Aon Jasmine
+  </a>
+  <div class="icons">
+    <a href="https://aonjasmine.com/account" aria-label="アカウント"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke-linecap="round"/></svg></a>
+    <a href="https://aonjasmine.com/products/frankincense-yemen" aria-label="カート"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-linecap="round"/></svg></a>
+  </div>
+</header>
+<nav class="mobmenu" id="mobmenu">
+  <a href="https://aonjasmine.com/">Home</a>
+  <a href="https://aonjasmine.com/collections/all">全ての商品</a>
+  <a href="https://aonjasmine.com/products/frankincense-yemen">乳香を購入</a>
+  <a href="./">巡り祭</a>
+  <a href="https://aonjasmine.com/pages/contact">お問い合わせ</a>
+</nav>
+
+<!-- HERO -->
+<section class="phero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Archive</span>
+    <h1>巡り祭 第二弾<em>Black Engine × お金の巡り</em></h1>
+    <p class="lead">ナビゲーター・渡邉有優美（あゆみかん）が、各界のゲストと語り合ったライブ配信。<br>見逃した回も、もう一度見たい回も、ここからまとめて。</p>
+    <div class="meta">
+      <span>全<b id="metaCount">—</b>回</span>
+      <span>アーカイブ<b>常時公開</b></span>
+      <span>視聴<b>無料</b></span>
+    </div>
+    <div class="acts">
+      <a href="#archive" class="btn btn-gold">アーカイブを見る</a>
+      <a href="#" class="btn btn-line" id="playlistBtn" hidden>YouTubeで再生リストを見る</a>
+      <a href="#" class="btn btn-line" data-channel hidden>チャンネルを見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHIVE -->
+<section class="sec" id="archive">
+  <div class="wrap">
+    <div class="sh rv">
+      <span class="eyebrow">All Episodes</span>
+      <h2>巡り祭 第二弾、全アーカイブ</h2>
+      <p>サムネイルをタップすると、そのままこのページで再生できます。ゲスト名やキーワードで絞り込みもできます。</p>
+    </div>
+
+    <div class="vtools rv">
+      <div class="vcount">全<b id="listCount">0</b>本</div>
+      <label class="vsearch">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2" stroke-linecap="round"/></svg>
+        <input type="search" id="q" placeholder="ゲスト名・キーワードで絞り込む" aria-label="動画を絞り込む">
+      </label>
+    </div>
+
+    <div class="vgrid rv d1" id="vgrid"></div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="sec band">
+  <div class="wrap">
+    <svg class="smoke" viewBox="0 0 34 74" aria-hidden="true"><path d="M17 72 C10 60 24 54 17 42 C10 30 24 24 17 12 C13 6 17 2 17 2"/></svg>
+    <h2 style="margin-top:26px">祭りのあとに、ひとつまみ。</h2>
+    <p>巡り祭でお話ししてきた「巡り」を、毎日の暮らしへ。イエメン産の乳香を、ひと粒から。</p>
+    <div class="acts">
+      <a href="https://aonjasmine.com/products/frankincense-yemen" class="btn btn-gold">乳香を見る</a>
+      <a href="https://aonjasmine.com/collections/all" class="btn btn-line">全ての商品</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wm">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#7B5EA7" stroke-width="1"/><g fill="#7B5EA7"><circle cx="20" cy="20" r="3.4"/><path d="M20 6 C23 13 23 15 20 20 C17 15 17 13 20 6Z"/><path d="M20 34 C23 27 23 25 20 20 C17 25 17 27 20 34Z"/><path d="M6 20 C13 23 15 23 20 20 C15 17 13 17 6 20Z"/><path d="M34 20 C27 23 25 23 20 20 C25 17 27 17 34 20Z"/></g></svg>
+    Aon Jasmine
+  </div>
+  <p class="tag">自分らしく、美しく、生きる女性へ。</p>
+  <div class="foot-links">
+    <a href="https://aonjasmine.com/collections/all">全ての商品</a>
+    <a href="https://aonjasmine.com/pages/about-us">About Us</a>
+    <a href="https://aonjasmine.com/pages/qa">Q&amp;A</a>
+    <a href="https://aonjasmine.com/pages/contact">お問い合わせ</a>
+    <a href="https://aonjasmine.com/policies/legal-notice">特定商取引法</a>
+    <a href="https://aonjasmine.com/policies/privacy-policy">プライバシーポリシー</a>
+    <a href="#" data-channel hidden>YouTubeチャンネル</a>
+  </div>
+  <p class="fine">※ 動画は YouTube の埋め込みです。再生時にYouTubeへ接続します。<br>このページはプレビュー用モックです。動画URL・タイトル・日付はご確認のうえ確定してください。<br>© Aon Jasmine</p>
+</footer>
+
+<script>
+/* ============================================================
+   ここだけ編集すれば動画一覧が入れ替わります。
+   url … YouTubeのURLをそのまま貼るだけでOK
+          （watch?v= / youtu.be / live/ / shorts/ / embed/ すべて可）
+   title, date, desc, tags, duration は任意。空でも表示できます。
+   （no…「第三回」などの表示、duration…「1:02:14」などの尺）
+   上から順に並びます（新しい回を上に置くのがおすすめ）。
+   ============================================================ */
+const PLAYLIST_URL = ""; // 再生リストのURLがあれば入れる（空ならボタンは非表示）
+const CHANNEL_URL  = "https://www.youtube.com/@333ayumi"; // 渡邉有優美さんのYouTubeチャンネル
+
+const VIDEOS = [
+  { url:"https://www.youtube.com/live/gPISpXleVFg", title:"ゲスト 下村志保美さん",
+    desc:"片付けるだけで、人生は変わる？", duration:"1:14:59", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 下間都代子さん",
+    desc:"受け取るお金が10倍以上になる、秘密の話。", duration:"1:22:10", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 香取貴信さん",
+    desc:"「○○○○に生きること」が、最高の巡り。", duration:"1:22:01", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 西澤ひろゆきさん",
+    desc:"お金の流れが止まる人の、やりがちな習慣。", duration:"1:12:01", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 宝来光子さん",
+    desc:"財布に1000円から人生逆転。お金のブロックは誰が作る？", duration:"1:05:53", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 谷口たかひささん",
+    desc:"世界を見てきた谷口さんが語る、お金の巡りが人生を変える話。", duration:"1:18:19", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 平光源さん",
+    desc:"精神科医が語る、ブラックエンジンの正体。", duration:"1:14:35", date:"", tags:[] },
+
+  { url:"", title:"ゲスト きちじさん",
+    desc:"ブラックエンジンとは？ 豊かさの流れを、あなたの人生にも。", duration:"1:13:02", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 今井了介さん",
+    desc:"ヒット曲の裏にあったブラックエンジン。その原点と生き方に迫る。", duration:"1:27:57", date:"", tags:[] },
+
+  { url:"", title:"ゲスト マツダミヒロさん",
+    desc:"巡り祭 第二弾スタート！ 巡りの法則で手に入る豊かさ。", duration:"59:11", date:"", tags:[] },
+
+  { url:"", title:"ゲスト 中野巧さん",
+    desc:"AI時代のブラックエンジン。これからの時代、お金の使い方で人生が変わる。", duration:"1:10:24", date:"", tags:[] },
+
+  { url:"https://www.youtube.com/live/uE_Mq3w27q8", title:"ゲスト 三凛さとしさん",
+    desc:"4年で2億の自己投資。お金のブロックを外して、豊かさが巡り出す人生へ。", duration:"1:16:57", date:"", tags:[] },
+];
+
+/* ---- ここから下は編集不要 ---- */
+
+// YouTubeのあらゆる形式のURL（または生のID）から動画IDを取り出す
+function ytId(input){
+  const s=(input||"").trim();
+  if(!s) return "";
+  if(/^[\w-]{11}$/.test(s)) return s;
+  const m=s.match(/(?:v=|\/live\/|\/shorts\/|\/embed\/|youtu\.be\/)([\w-]{11})/);
+  return m ? m[1] : "";
+}
+
+const grid=document.getElementById('vgrid');
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const items=VIDEOS.map((v,i)=>({...v,id:ytId(v.url),i}));
+
+document.getElementById('listCount').textContent=items.length;
+document.getElementById('metaCount').textContent=items.length;
+
+function linkOut(el,url){
+  if(!el||!url) return;
+  el.href=url; el.target="_blank"; el.rel="noopener"; el.hidden=false;
+}
+linkOut(document.getElementById('playlistBtn'),PLAYLIST_URL);
+document.querySelectorAll('[data-channel]').forEach(el=>linkOut(el,CHANNEL_URL));
+
+const PLAY_ICON='<span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
+const SMOKE='<svg class="smoke" viewBox="0 0 34 74" aria-hidden="true"><path d="M17 72 C10 60 24 54 17 42 C10 30 24 24 17 12 C13 6 17 2 17 2"/></svg>';
+
+function cardHTML(v){
+  const body=`<div class="vbody">
+      ${v.date?`<div class="vdate">${esc(v.date)}</div>`:''}
+      <h3>${esc(v.title||v.no||'巡り祭')}</h3>
+      ${v.desc?`<p>${esc(v.desc)}</p>`:''}
+      ${(v.tags&&v.tags.length)?`<div class="tags">${v.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>`:''}
+    </div>`;
+
+  if(!v.id){
+    return `<article class="vcard" data-i="${v.i}">
+      <div class="vthumb soon"><div class="ph">${SMOKE}<em>Coming soon</em><b>準備中</b></div></div>
+      ${body}</article>`;
+  }
+
+  return `<article class="vcard" data-i="${v.i}">
+      <button class="vthumb" data-id="${esc(v.id)}" aria-label="${esc(v.title||v.no||'動画')}を再生">
+        <img src="https://i.ytimg.com/vi/${esc(v.id)}/maxresdefault.jpg"
+             onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg'"
+             alt="" loading="lazy" decoding="async" width="1280" height="720">
+        ${v.no?`<span class="no">${esc(v.no)}</span>`:''}
+        ${v.duration?`<span class="dur">${esc(v.duration)}</span>`:''}
+        ${PLAY_ICON}
+      </button>
+      ${body}</article>`;
+}
+
+function render(list){
+  if(!list.length){
+    grid.innerHTML=`<div class="vempty">該当する回が見つかりませんでした。<br>キーワードを変えてお試しください。</div>`;
+    return;
+  }
+  grid.innerHTML=list.map(cardHTML).join('');
+  document.getElementById('listCount').textContent=list.length;
+}
+render(items);
+
+// サムネイルをクリックしたときだけ iframe を読み込む（初期表示を軽くするため）
+grid.addEventListener('click',e=>{
+  const btn=e.target.closest('.vthumb[data-id]');
+  if(!btn) return;
+  const id=btn.dataset.id;
+  const holder=document.createElement('div');
+  holder.className='vthumb';
+  holder.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1"
+      title="巡り祭" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+  btn.closest('.vcard').classList.add('playing');
+  btn.replaceWith(holder);
+});
+
+// 絞り込み
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{
+  const k=q.value.trim().toLowerCase();
+  if(!k) return render(items);
+  render(items.filter(v=>[v.no,v.title,v.date,v.desc,...(v.tags||[])].join(' ').toLowerCase().includes(k)));
+});
+
+// reveal
+const rvs=[...document.querySelectorAll('.rv')];
+const show=el=>el.classList.add('in');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){show(e.target);o.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -8% 0px"});
+  rvs.forEach(el=>io.observe(el));
+} else rvs.forEach(show);
+setTimeout(()=>rvs.forEach(show),1200);
+
+// モバイルメニュー
+const ham=document.getElementById('ham'),mm=document.getElementById('mobmenu');
+if(ham&&mm){
+  ham.addEventListener('click',()=>{const o=mm.classList.toggle('open');ham.setAttribute('aria-expanded',o);ham.textContent=o?'✕':'☰';});
+  mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');ham.textContent='☰';ham.setAttribute('aria-expanded','false');}));
+}
+</script>
